@@ -1,0 +1,1 @@
+print("Ikkinchi versiya uchun")
